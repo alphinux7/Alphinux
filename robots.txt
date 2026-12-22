@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alphinux7.github.io/Alphinux/sitemap.xml
